@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cones Trufados Gourmet</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+  <div class="container">
+    <nav>
+      <a href="#sabores">Sabores</a>
+      <a href="#" id="carrinho-link">Carrinho (<span id="carrinho-count">0</span>) 🛒</a>
+    </nav>
+  </div>
+</header>
+
+
+  <main>
+    <section id="sabores" class="sabores">
+      <h1>Nossos Sabores</h1>
+      <div class="cards">
+        <div class="card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbdYfKVsY1e-TZiJ7Gr-c-TpeMAFjwM_bedQ&s" alt="Cone Trufado Chocolate" class="card-img" />
+          <div class="content">
+            <h3>Cone Trufado Chocolate</h3>
+            <p>Recheio cremoso de chocolate ao leite.</p>
+            <p><strong>R$ 10,00</strong></p>
+            <button class="btn-add" data-nome="Cone Trufado Chocolate" data-preco="10.00">Adicionar</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT98ge0HXfh3Ew9AYiLk0uoJUY5J3rxZ4nRCA&s" alt="Cone Trufado Doce de Leite" class="card-img" />
+          <div class="content">
+            <h3>Cone Trufado Dois amores</h3>
+            <p>Recheio suave de Brigadeiro com leite ninho.</p>
+            <p><strong>R$ 10,00</strong></p>
+            <button class="btn-add" data-nome="Cone Trufado Dois amores" data-preco="10.00">Adicionar</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://cdn.awsli.com.br/2500x2500/2662/2662252/produto/236332605/produtos-cone-leite-ninho-eik15oy2a6.png" alt="Cone Trufado Nutella" class="card-img" />
+          <div class="content">
+            <h3>Cone Trufado Leite ninho</h3>
+            <p>Recheio irresistível de Leite ninho cremoso.</p>
+            <p><strong>R$ 10,00</strong></p>
+            <button class="btn-add" data-nome="Cone Trufado Leite ninho" data-preco="10.00">Adicionar</button>
+          </div>
+        </div>
+        
+ <div class="card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH8y5HqETs9hlUaqOs4coulCDMYBV1iyix_Q&s" alt="Cone Trufado Nutella" class="card-img" />
+          <div class="content">
+            <h3>Cone Trufado maracujá </h3>
+            <p>Recheio cremoso de mousse de maracujá.</p>
+            <p><strong>R$ 10,00</strong></p>
+            <button class="btn-add" data-nome="Cone Trufado Leite ninho" data-preco="10.00">Adicionar</button>
+          </div>
+        </div>
+
+         <div class="card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-KAhu3eNIMBTzeOVZLAPP1I6K4__6d7Fd2w&s" alt="Cone Trufado Nutella" class="card-img" />
+          <div class="content">
+            <h3>Cone Trufado Beijinho </h3>
+            <p>Recheio cremoso de beijinho.</p>
+            <p><strong>R$ 10,00</strong></p>
+            <button class="btn-add" data-nome="Cone Trufado Leite ninho" data-preco="10.00">Adicionar</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+   
+  </main>
+
+  <!-- Modal Carrinho -->
+  <div id="modal-carrinho" class="modal hidden">
+    <div class="modal-content">
+      <button id="fechar-carrinho" class="fechar-btn" title="Fechar">×</button>
+      <h2>Seu Carrinho</h2>
+      <div id="carrinho-itens"></div>
+      <p id="total-carrinho">Total: R$ 0,00</p>
+      <button id="btn-finalizar" disabled>Finalizar Compra</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,287 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff8f8;
+  color: #4b1a1a;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 10px 20px;
+}
+
+header {
+  background-color: #6a1b1b;
+  color: white;
+  padding: 20px 0;
+  box-shadow: 0 3px 10px rgba(106, 27, 27, 0.3);
+}
+
+header nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 30px;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  padding-bottom: 5px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+header nav a:hover {
+  border-color: #ff7b7b;
+  color: #ff7b7b;
+}
+
+main {
+  margin: 40px auto;
+  max-width: 960px;
+  padding: 0 20px;
+}
+
+h1 {
+  font-weight: 600;
+  font-size: 1.5rem;
+  color: #6a1b1b;
+  text-align: center;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-weight: 700;
+  color: #7a2b2b;
+  margin-bottom: 30px;
+  text-align: center;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+/* Cards container */
+.sabores .cards {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding-bottom: 40px;
+}
+
+/* Card estilizado e moderno */
+.card {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 12px 20px rgba(106, 27, 27, 0.12);
+  max-width: 600px;
+  width: 100%;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  flex: 1 1 320px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 30px rgba(106, 27, 27, 0.25);
+}
+
+/* Imagem do card */
+.card-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 16px;
+  object-fit: cover;
+  flex-shrink: 0;
+  box-shadow: 0 8px 12px rgba(106, 27, 27, 0.1);
+}
+
+/* Conteúdo do card */
+.card > .content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+  flex-grow: 1;
+}
+
+.card h3 {
+  margin-bottom: 12px;
+  color: #5a1010;
+  font-weight: 800;
+  font-size: 1.4rem;
+  letter-spacing: 0.03em;
+}
+
+.card p {
+  margin-bottom: 12px;
+  color: #7a2b2b;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.card p strong {
+  font-size: 1.15rem;
+  color: #6a1b1b;
+}
+
+/* Botão moderno */
+.btn-add {
+  background-color: #6a1b1b;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1rem;
+  width: fit-content;
+  transition: background-color 0.35s ease, box-shadow 0.35s ease;
+  box-shadow: 0 6px 12px rgba(106, 27, 27, 0.25);
+}
+
+.btn-add:hover {
+  background-color: #8c2b2b;
+  box-shadow: 0 8px 20px rgba(140, 43, 43, 0.45);
+}
+
+.contato {
+  margin-top: 60px;
+  text-align: center;
+  color: #6a1b1b;
+  font-size: 1.1rem;
+  letter-spacing: 0.05em;
+}
+
+/* Modal Carrinho */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(106, 27, 27, 0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  backdrop-filter: blur(5px);
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modal-content {
+  background-color: white;
+  padding: 30px 35px;
+  border-radius: 20px;
+  width: 360px;
+  max-width: 90%;
+  position: relative;
+  box-shadow: 0 12px 32px rgba(106, 27, 27, 0.3);
+  font-family: 'Poppins', sans-serif;
+}
+
+.fechar-btn {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  background: transparent;
+  border: none;
+  font-size: 28px;
+  color: #6a1b1b;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.fechar-btn:hover {
+  color: #ff7b7b;
+}
+
+.carrinho-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.carrinho-item button.btn-remover {
+  background: transparent;
+  border: none;
+  color: #c62828;
+  font-size: 18px;
+  cursor: pointer;
+  margin-left: 12px;
+  transition: color 0.3s ease;
+}
+
+.carrinho-item button.btn-remover:hover {
+  color: #ff4747;
+}
+
+#total-carrinho {
+  font-weight: 800;
+  text-align: right;
+  margin-top: 20px;
+  color: #6a1b1b;
+  font-size: 1.2rem;
+}
+
+#btn-finalizar {
+  margin-top: 30px;
+  width: 100%;
+  background-color: #6a1b1b;
+  border: none;
+  padding: 14px 0;
+  border-radius: 35px;
+  color: white;
+  font-weight: 800;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 8px 20px rgba(106, 27, 27, 0.35);
+}
+
+#btn-finalizar:disabled {
+  background-color: #d1a5a5;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+#btn-finalizar:not(:disabled):hover {
+  background-color: #8c2b2b;
+  box-shadow: 0 10px 28px rgba(140, 43, 43, 0.6);
+}
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
+  font-size: 1.8rem;
+  color: white;
+  letter-spacing: 2px;
+  user-select: none;
+}
